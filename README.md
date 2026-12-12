@@ -1,93 +1,102 @@
-# Phase 2 Code Challenge: Plantsy
+# Plantsy - React Plantshop Application
 
-## Demo
+## Project Overview
 
-Use this gif as an example of how the app should work.
+Plantsy is a React application for managing plants in a plant shop.
 
-![Demo GIF](./demo.gif)
+## Features
 
-## Instructions
+- Display all plants from the backend.
+- Add new plants using a form.
+- Mark plants as out of stock.
+- Search plants by name.
 
-Welcome to Plantsy! You've been tasked with building out some features for the
-admin side of a plant store. The designers have put together the components and
-CSS. Now it's up to you to bring the features to life by adding stateful logic
-as well as persisting data to the backend via our API.
+## Testing
 
-Your job will be to make our app work according to the user stories you will
-find the [Deliverables](#Deliverables) section.
+All 10 automated tests passed successfully.
 
-## Setup
+## Technologies Used
 
-1. Run `npm install` in your terminal.
-2. Run `npm run server`. This will run your backend on port `6001`.
-3. In a new terminal, run `npm run dev`.
+- React
+- JavaScript
+- JSX
+- CSS
+- Vite
+- JSON Server
+- Fetch API
+- Vitest
+- Git and GitHub
 
-Make sure to open [http://localhost:6001/plants](http://localhost:6001/plants)
-in the browser to verify that your backend is working before you proceed!
+## Installation
 
-## Endpoints
+Clone the repository:
 
-The base URL for your backend is: `http://localhost:6001`
+    git clone https://github.com/rufusmidumbi-png/react-hooks-plantshop-cr-vite.git
 
-## Deliverables
+Navigate into the project:
 
-As a user:
+    cd react-hooks-plantshop-cr-vite
 
-1. When the app starts, I can see all plants.
-2. I can add a new plant to the page by submitting the form.
-3. I can mark a plant as "sold out".
-4. I can search for plants by their name and see a filtered list of plants.
+Install dependencies:
 
-### Endpoints for Core Deliverables
+    npm install
 
-#### GET /plants
+## Running the Application
 
-Example Response:
+Start the backend server:
 
-```json
-[
-  {
-    "id": 1,
-    "name": "Aloe",
-    "image": "./images/aloe.jpg",
-    "price": 15.99
-  },
-  {
-    "id": 2,
-    "name": "ZZ Plant",
-    "image": "./images/zz-plant.jpg",
-    "price": 25.98
-  }
-]
-```
+    npm run server
 
-#### POST `/plants`
+The backend runs at http://localhost:6001.
 
-Required Headers:
+Open another terminal and start the React application:
 
-```js
-{
-  "Content-Type": "application/json"
-}
-```
+    npm run dev
 
-Request Object:
+Open the local URL displayed by Vite in your browser.
 
-```json
-{
-  "name": "string",
-  "image": "string",
-  "price": number
-}
-```
+## API Endpoints
 
-Example Response:
+### GET /plants
 
-```json
-{
-  "id": 1,
-  "name": "Aloe",
-  "image": "./images/aloe.jpg",
-  "price": 15.99
-}
-```
+Retrieves all plants from the backend.
+
+### POST /plants
+
+Creates a new plant and saves it to the backend.
+
+## Application Screenshots
+
+### Screenshot 1: Plantshop Application
+
+![Plantshop Application](screenshots/PlantShop1.png)
+
+### Screenshot 2: Plantshop Features
+
+![Plantshop Features](screenshots/PlantShop2.png)
+
+## Automated Testing
+
+Run the tests using:
+
+    npm run test -- --run
+
+Results:
+
+- Test files passed: 5/5
+- Automated tests passed: 10/10
+
+## Author
+
+Rufus Midumbi
+
+## Conclusion
+
+The Plantsy application demonstrates React state management,
+API integration, form handling, conditional rendering,
+and dynamic plant searching.
+
+All four required features were implemented and verified
+through manual and automated testing.
+
+The application successfully passed all 10 local automated tests. 
